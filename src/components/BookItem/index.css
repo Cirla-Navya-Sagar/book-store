@@ -1,0 +1,86 @@
+.card{
+    display: flex;
+    flex-direction: row;
+    border-style: solid;
+    align-items: center;
+    border-radius: 25px;
+    border-color: lightgray;
+    border-width: 1px;
+    gap: 40px;
+    height: 300px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+.card img{
+    width: 12%;
+    height: 90%;
+    padding: 20px;
+}
+
+.icon-cont{
+    margin-left: 20px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.icons-bg{
+ border: 1px gray solid;
+ border-radius: 50%;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ padding: 10px;   
+}
+
+.icons-bg:hover{
+    background-color: #ee9b00;
+    color: #ffffff;
+}
+
+.icon{
+    height: 20px;
+    width: 20px;
+}
+
+.add-to-cart-btn{
+    height: 40px;
+    width: 120px;
+    background-color: #003f88;
+    color: #ffffff;
+    border-radius: 10px;
+    border-style: none;
+}
+
+.add-to-cart-btn:hover{
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.btn-icon-cont{
+    display: flex;
+    align-items: center;
+}
+
+.stars{
+    color:#ee9b00;
+    height: 20px;
+    width: 20px;
+}
+
+.card-text h3{
+    color: #457b9d;
+}
+.card-text h1{
+    color: #1d3557;
+}
+
+li{
+    list-style-type: none;
+}
+
+.remove-underline{
+    text-decoration: none;
+    color: black;
+}

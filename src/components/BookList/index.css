@@ -1,0 +1,30 @@
+.book-items-style{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 95vw;
+    gap:10px;
+}
+.container-bg{
+    background-color: #e3f2fd;
+}
+
+.search-input-cont{
+    display: flex;
+    padding: 15px;
+    margin-left: 50px;
+}
+.search-input-cont input{
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    height: 30px;
+    width: 250px;
+    border-width: 1px;
+}
+.search-input-cont button{
+    background-color: #003f88;
+    color: white;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    border-width: 1px;
+}
